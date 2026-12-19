@@ -75,17 +75,20 @@ mvn forbiddenapis:testCheck
 
 # News and Noteworthy
 
-* v1.1.2 - 2026-12-19
-  * Removed `forbidden-apis-java8.txt` - all consumers are on Java 17 or later and use `forbidden-apis-java9.txt`
-  * The signature test now fails on signatures that cannot be resolved
-  * Allowed `java.io.StringWriter` and `String.replace(CharSequence,CharSequence)` again - on Java 17 the ph-commons alternatives are not faster
-  * Updated the messages to name the actual ph-commons replacements
-* v1.1.1 - 2018-03-28
-  * Fixed a typo in Java9 file, and added a test for reading
-* v1.1.0 - 2018-03-28
-  * Changed filenames to `forbidden-apis-java8.txt` and `forbidden-apis-java9.txt`  
-* v1.0.0 - 2017-03-29
-  * Initial version containing `forbidden-apis.txt`
+v1.1.2 - 2026-12-19
+* Removed `forbidden-apis-java8.txt` - all consumers are on Java 17 or later and use `forbidden-apis-java9.txt`
+* The signature test now fails on signatures that cannot be resolved
+* Allowed `java.io.StringWriter` and `String.replace(CharSequence,CharSequence)` again - on Java 17 the ph-commons alternatives are not faster
+* Updated the messages to name the actual ph-commons replacements
+
+v1.1.1 - 2018-03-28
+* Fixed a typo in Java9 file, and added a test for reading
+
+v1.1.0 - 2018-03-28
+* Changed filenames to `forbidden-apis-java8.txt` and `forbidden-apis-java9.txt`  
+
+v1.0.0 - 2017-03-29
+* Initial version containing `forbidden-apis.txt`
 
 ---
 
