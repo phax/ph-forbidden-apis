@@ -70,11 +70,7 @@ public final class ReadAllFuncTest
     options.add (FAIL_ON_MISSING_CLASSES);
     options.add (FAIL_ON_VIOLATION);
     options.add (DISABLE_CLASSLOADING_CACHE);
-    if (false)
-    {
-      // Error when running Java 9 on the Java 8 fileset
-      options.add (FAIL_ON_UNRESOLVABLE_SIGNATURES);
-    }
+    options.add (FAIL_ON_UNRESOLVABLE_SIGNATURES);
 
     final Checker checker = new Checker (log, ClassLoader.getSystemClassLoader (), options);
 

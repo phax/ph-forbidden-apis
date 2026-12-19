@@ -9,7 +9,7 @@ java.lang.Short#<init>(short)
 java.math.BigDecimal#<init>(double)
 java.math.BigDecimal#<init>(double,java.math.MathContext)
 
-@defaultMessage Use non-blocking versions instead
+@defaultMessage Use the unsynchronised NonBlocking* versions from ph-commons instead
 java.io.BufferedInputStream
 java.io.BufferedOutputStream
 java.io.BufferedReader
@@ -19,14 +19,16 @@ java.io.ByteArrayOutputStream
 java.io.PushbackInputStream
 java.io.PushbackReader
 java.io.StringReader
-java.io.StringWriter
 java.util.Properties
 
-@defaultMessage Use StringHelper methods instead
+@defaultMessage Use StringReplace.replaceAll instead
 java.lang.String#replace(char,char)
-java.lang.String#replace(java.lang.CharSequence,java.lang.CharSequence)
+
+@defaultMessage Uncached regular expression: use StringReplace.replaceAll for literal text or a Pattern from RegExCache
 java.lang.String#replaceAll(java.lang.String,java.lang.String)
 java.lang.String#replaceFirst(java.lang.String,java.lang.String)
+
+@defaultMessage Use StringHelper.getExploded or getExplodedArray instead (String.split uses regular expressions and drops trailing empty tokens)
 java.lang.String#split(java.lang.String)
 java.lang.String#split(java.lang.String,int)
 

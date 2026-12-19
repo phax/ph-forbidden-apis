@@ -9,6 +9,7 @@
 
 [Forbidden APIs](https://github.com/policeman-tools/forbidden-apis) signature for my projects.
 They are mostly about style and performance and not so much about correctness.
+The measurements behind the performance rules are in [BENCHMARKS.md](BENCHMARKS.md).
 
 ## Usage in Maven
 
@@ -41,7 +42,7 @@ Put a call to the forbidden-apis plugin and add this as a signatureArtifact:
               <artifactId>ph-forbidden-apis</artifactId>
               <version>1.1.1</version>
               <type>jar</type>
-              <path>forbidden-apis-java8.txt</path>
+              <path>forbidden-apis-java9.txt</path>
             </signaturesArtifact>
           </signaturesArtifacts>
           <excludes>
@@ -74,6 +75,11 @@ mvn forbiddenapis:testCheck
 
 # News and Noteworthy
 
+* v1.1.2 - 2026-12-19
+  * Removed `forbidden-apis-java8.txt` - all consumers are on Java 17 or later and use `forbidden-apis-java9.txt`
+  * The signature test now fails on signatures that cannot be resolved
+  * Allowed `java.io.StringWriter` and `String.replace(CharSequence,CharSequence)` again - on Java 17 the ph-commons alternatives are not faster
+  * Updated the messages to name the actual ph-commons replacements
 * v1.1.1 - 2018-03-28
   * Fixed a typo in Java9 file, and added a test for reading
 * v1.1.0 - 2018-03-28
