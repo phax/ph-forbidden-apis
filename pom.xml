@@ -25,7 +25,7 @@
     <version>3.2.0</version>
   </parent>
   <artifactId>ph-forbidden-apis</artifactId>
-  <version>1.1.2-SNAPSHOT</version>
+  <version>1.1.2</version>
   <packaging>jar</packaging>
   <name>ph-forbidden-apis</name>
   <description>Forbidden APIs rules</description>
@@ -44,7 +44,7 @@
     <connection>scm:git:https://github.com/phax/ph-forbidden-apis.git</connection>
     <developerConnection>scm:git:https://github.com/phax/ph-forbidden-apis.git</developerConnection>
     <url>http://github.com/phax/ph-forbidden-apis</url>
-    <tag>HEAD</tag>
+    <tag>ph-forbidden-apis-1.1.2</tag>
   </scm>
   
   <organization>
